@@ -1,0 +1,40 @@
+# SyntaxError: invalid syntax
+if 5 > 3
+    print("Hello")
+
+
+# SyntaxError: cannot assign to literal
+5 = 10
+
+
+# NameError: name is not defined
+print(hello)
+
+
+# SyntaxError: unterminated string literal
+print("Привет)
+
+
+# TypeError: unsupported operand type(s)
+print("Привет" + 5)
+
+
+# IndentationError: expected an indented block
+if 5 > 3:
+print("Hello")
+
+
+# IndentationError: unindent does not match any outer indentation level
+if True:
+    print("Hello")
+  print("World")
+
+
+# ValueError: math domain error
+import math
+print(math.sqrt(-5))
+
+
+# OverflowError: math range error
+import math
+print(math.exp(1000))
